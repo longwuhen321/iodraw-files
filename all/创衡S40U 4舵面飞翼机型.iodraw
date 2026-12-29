@@ -153,7 +153,7 @@
           <mxGeometry x="890" y="700" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="O6XCD5XbfMg_YHP388uV-3" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;ECU&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="wires">
-          <mxGeometry x="1260" y="730" width="110" height="40" as="geometry" />
+          <mxGeometry x="1248.75" y="588" width="32.5" height="21" as="geometry" />
         </mxCell>
         <mxCell id="frames" value="设备框及模块" parent="0" />
         <mxCell id="mE4VjG2YgsgjTHfdD5Ki-10" value="" style="shape=rectangle;rounded=0;shadow=0;strokeColor=#d6b656;fillColor=#fff2cc;strokeWidth=1.2;fontFamily=SimSun;fontSize=17;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;" parent="frames" vertex="1">
