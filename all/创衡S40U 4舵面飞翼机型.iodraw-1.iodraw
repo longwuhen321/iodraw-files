@@ -270,7 +270,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="O6XCD5XbfMg_YHP388uV-18" value="惯导固件升级接口，&lt;span style=&quot;background-color: initial;&quot;&gt;刷新固件时使用&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="wires">
-          <mxGeometry x="1115" y="741" width="200" height="40" as="geometry" />
+          <mxGeometry x="1110" y="741" width="210" height="40" as="geometry" />
         </mxCell>
         <mxCell id="O6XCD5XbfMg_YHP388uV-20" value="以太网" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" vertex="1" parent="wires">
           <mxGeometry x="990" y="799" width="40" height="20" as="geometry">
