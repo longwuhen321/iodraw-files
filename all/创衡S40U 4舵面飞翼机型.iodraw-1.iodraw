@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" version="24.7.17">
   <diagram id="s40u_reference_replica" name="接线图">
-    <mxGraphModel dx="600" dy="337" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="1500" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="500" dy="280" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="1500" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="frames" value="设备框及模块" parent="0" />
@@ -133,11 +133,11 @@
         </mxCell>
         <mxCell id="mE4VjG2YgsgjTHfdD5Ki-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;orthogonalLoop=0;strokeColor=#222222;strokeWidth=1.2;startArrow=none;endArrow=classic;startFill=1;endFill=1;startSize=6;endSize=6;jumpStyle=none;exitX=0;exitY=0.75;entryX=0.994;entryY=0.877;entryPerimeter=0;entryDx=0;entryDy=0;exitDx=0;exitDy=0;" parent="wires" edge="1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="830" y="799" as="sourcePoint" />
-            <mxPoint x="559.28" y="795.2600000000001" as="targetPoint" />
+            <mxPoint x="830" y="798" as="sourcePoint" />
+            <mxPoint x="559.28" y="794.2600000000001" as="targetPoint" />
             <Array as="points">
+              <mxPoint x="830" y="794" />
               <mxPoint x="630" y="794" />
-              <mxPoint x="630" y="795" />
             </Array>
           </mxGeometry>
         </mxCell>
