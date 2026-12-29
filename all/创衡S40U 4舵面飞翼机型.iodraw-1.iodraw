@@ -261,8 +261,10 @@
         <mxCell id="O6XCD5XbfMg_YHP388uV-9" value="TTL转232模块" style="shape=text;rounded=0;strokeColor=none;fillColor=none;strokeWidth=0;fontFamily=Times New Roman;fontSize=12;fontColor=#111111;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=right;verticalAlign=middle;spacing=0;rotation=0;" vertex="1" parent="wires">
           <mxGeometry x="709" y="770" width="82" height="18" as="geometry" />
         </mxCell>
-        <mxCell id="O6XCD5XbfMg_YHP388uV-10" value="Text" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="wires">
-          <mxGeometry x="615" y="798" width="50" height="30" as="geometry" />
+        <mxCell id="O6XCD5XbfMg_YHP388uV-11" value="232-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" vertex="1" parent="wires">
+          <mxGeometry x="620" y="802" width="40" height="20" as="geometry">
+            <mxRectangle x="1090" y="760" width="110" height="30" as="alternateBounds" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="junctions" value="电源连接点" parent="0" />
         <mxCell id="labels" value="文字标注" parent="0" />
