@@ -297,9 +297,6 @@
         <mxCell id="mE4VjG2YgsgjTHfdD5Ki-32" value="232-1" style="shape=text;rounded=0;strokeColor=none;fillColor=none;strokeWidth=0;fontFamily=Times New Roman;fontSize=14.5;fontColor=#111111;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=right;verticalAlign=middle;spacing=0;rotation=0;" parent="labels" vertex="1">
           <mxGeometry x="660" y="663" width="132" height="18" as="geometry" />
         </mxCell>
-        <mxCell id="mE4VjG2YgsgjTHfdD5Ki-83" value="4.5-9V" style="shape=text;rounded=0;strokeColor=none;fillColor=none;strokeWidth=0;fontFamily=Times New Roman;fontSize=20;fontColor=#FFFFFF;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;rotation=0;labelBackgroundColor=#FF0000;" parent="labels" vertex="1">
-          <mxGeometry x="320" y="217" width="100" height="43" as="geometry" />
-        </mxCell>
         <mxCell id="pwm2_label" value="PWM2" style="shape=text;rounded=0;strokeColor=none;fillColor=none;strokeWidth=0;fontFamily=Times New Roman;fontSize=14.5;fontColor=#111111;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=right;verticalAlign=middle;spacing=0;rotation=0;" parent="labels" vertex="1">
           <mxGeometry x="660" y="283" width="132" height="18" as="geometry" />
         </mxCell>
