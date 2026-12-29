@@ -283,7 +283,7 @@
         <mxCell id="O6XCD5XbfMg_YHP388uV-21" value="下载日志" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="wires">
           <mxGeometry x="1120" y="822" width="120" height="41" as="geometry" />
         </mxCell>
-        <mxCell id="O6XCD5XbfMg_YHP388uV-24" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;4.5-9V&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="wires">
+        <mxCell id="O6XCD5XbfMg_YHP388uV-24" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;4.5-9V&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#FF0000;" vertex="1" parent="wires">
           <mxGeometry x="310" y="210" width="120" height="41" as="geometry" />
         </mxCell>
         <mxCell id="junctions" value="电源连接点" parent="0" />
