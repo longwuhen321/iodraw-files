@@ -266,7 +266,7 @@
             <mxRectangle x="1090" y="760" width="110" height="30" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="O6XCD5XbfMg_YHP388uV-18" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="wires">
+        <mxCell id="O6XCD5XbfMg_YHP388uV-18" value="惯导固件升级接口&lt;div&gt;刷新固件时使用&lt;/div&gt;&lt;div&gt;装机不需要连接&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="wires">
           <mxGeometry x="1105" y="725" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="junctions" value="电源连接点" parent="0" />
