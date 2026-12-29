@@ -162,9 +162,6 @@
         <mxCell id="mE4VjG2YgsgjTHfdD5Ki-11" value="RC 接收机" style="shape=text;rounded=0;strokeColor=none;fillColor=none;strokeWidth=0;fontFamily=SimSun;fontSize=17;fontColor=#111111;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;rotation=0;" parent="mE4VjG2YgsgjTHfdD5Ki-10" vertex="1">
           <mxGeometry x="5" width="220" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="ground_station" value="中勍惯导" style="shape=rectangle;rounded=0;shadow=0;strokeColor=#d6b656;fillColor=#fff2cc;strokeWidth=1.2;fontFamily=SimSun;fontSize=17;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="frames" vertex="1">
-          <mxGeometry x="810" y="741" width="230" height="69" as="geometry" />
-        </mxCell>
         <mxCell id="mE4VjG2YgsgjTHfdD5Ki-25" value="" style="shape=rectangle;rounded=0;shadow=0;strokeColor=#d6b656;fillColor=#fff2cc;strokeWidth=1.2;fontFamily=SimSun;fontSize=17;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;" parent="frames" vertex="1">
           <mxGeometry x="810" y="685" width="230" height="44" as="geometry" />
         </mxCell>
@@ -248,6 +245,9 @@
         </mxCell>
         <mxCell id="pwm6_device_text" value="左外翼" style="shape=text;rounded=0;strokeColor=none;fillColor=none;strokeWidth=0;fontFamily=SimSun;fontSize=17;fontColor=#111111;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;rotation=0;" parent="pwm6_device" vertex="1">
           <mxGeometry x="5" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ground_station" value="中勍惯导" style="shape=rectangle;rounded=0;shadow=0;strokeColor=#d6b656;fillColor=#fff2cc;strokeWidth=1.2;fontFamily=SimSun;fontSize=17;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="frames" vertex="1">
+          <mxGeometry x="810" y="741" width="230" height="69" as="geometry" />
         </mxCell>
         <mxCell id="junctions" value="电源连接点" parent="0" />
         <mxCell id="labels" value="文字标注" parent="0" />
