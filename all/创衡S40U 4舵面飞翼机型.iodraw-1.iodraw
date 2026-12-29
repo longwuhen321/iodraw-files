@@ -278,7 +278,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="O6XCD5XbfMg_YHP388uV-21" value="下载日志" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="wires">
-          <mxGeometry x="1110" y="799" width="210" height="60" as="geometry" />
+          <mxGeometry x="1110" y="799" width="210" height="41" as="geometry" />
         </mxCell>
         <mxCell id="junctions" value="电源连接点" parent="0" />
         <mxCell id="labels" value="文字标注" parent="0" />
