@@ -253,7 +253,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="O6XCD5XbfMg_YHP388uV-8" value="TTL转232" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" vertex="1" parent="wires">
+        <mxCell id="O6XCD5XbfMg_YHP388uV-8" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" vertex="1" parent="wires">
           <mxGeometry x="700" y="770" width="100" height="50" as="geometry">
             <mxRectangle x="1090" y="760" width="110" height="30" as="alternateBounds" />
           </mxGeometry>
