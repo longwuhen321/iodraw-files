@@ -131,10 +131,10 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="mE4VjG2YgsgjTHfdD5Ki-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;orthogonalLoop=0;strokeColor=#222222;strokeWidth=1.2;startArrow=none;endArrow=classic;startFill=1;endFill=1;startSize=6;endSize=6;jumpStyle=none;exitX=0;exitY=0.5;entryX=0.994;entryY=0.877;entryPerimeter=0;entryDx=0;entryDy=0;exitDx=0;exitDy=0;" parent="wires" edge="1">
+        <mxCell id="mE4VjG2YgsgjTHfdD5Ki-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;orthogonalLoop=0;strokeColor=#222222;strokeWidth=1.2;startArrow=none;endArrow=classic;startFill=1;endFill=1;startSize=6;endSize=6;jumpStyle=none;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="wires" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="830" y="793" as="sourcePoint" />
-            <mxPoint x="559.28" y="795.2600000000001" as="targetPoint" />
+            <mxPoint x="620" y="810" as="targetPoint" />
             <Array as="points">
               <mxPoint x="830" y="794" />
               <mxPoint x="559" y="794" />
