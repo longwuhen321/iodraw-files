@@ -272,10 +272,13 @@
         <mxCell id="O6XCD5XbfMg_YHP388uV-18" value="惯导固件升级接口&lt;div&gt;刷新固件时使用&lt;/div&gt;&lt;div&gt;装机不需要连接&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="wires">
           <mxGeometry x="1110" y="730" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="O6XCD5XbfMg_YHP388uV-20" value="422-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" vertex="1" parent="wires">
+        <mxCell id="O6XCD5XbfMg_YHP388uV-20" value="以太网" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" vertex="1" parent="wires">
           <mxGeometry x="990" y="799" width="40" height="20" as="geometry">
             <mxRectangle x="1090" y="760" width="110" height="30" as="alternateBounds" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="O6XCD5XbfMg_YHP388uV-21" value="惯导固件升级接口&lt;div&gt;刷新固件时使用&lt;/div&gt;&lt;div&gt;装机不需要连接&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="wires">
+          <mxGeometry x="1120" y="740" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="junctions" value="电源连接点" parent="0" />
         <mxCell id="labels" value="文字标注" parent="0" />
