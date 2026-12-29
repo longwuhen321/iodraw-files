@@ -56,10 +56,10 @@
           <mxGeometry x="65" y="426" width="230" height="180" as="geometry" />
         </mxCell>
         <mxCell id="connector" value="" style="shape=rectangle;rounded=0;shadow=0;strokeColor=#d79b00;fillColor=#ffe6cc;strokeWidth=1.2;fontFamily=SimSun;fontSize=17;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;" parent="frames" vertex="1">
-          <mxGeometry x="440" y="160" width="120" height="770" as="geometry" />
+          <mxGeometry x="440" y="160" width="120" height="740" as="geometry" />
         </mxCell>
         <mxCell id="connector_label" value="J30J-37&#xa;转换板" style="shape=text;rounded=0;strokeColor=none;fillColor=none;strokeWidth=0;fontFamily=SimSun;fontSize=17;fontColor=#111111;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;rotation=0;" parent="connector" vertex="1">
-          <mxGeometry x="5.454545454545454" y="359.0673575129534" width="109.09090909090908" height="51.865284974093264" as="geometry" />
+          <mxGeometry x="5.454545454545454" y="345.0777202072539" width="109.09090909090908" height="49.84455958549223" as="geometry" />
         </mxCell>
         <mxCell id="pwm2_device" value="" style="shape=rectangle;rounded=0;shadow=0;strokeColor=#d6b656;fillColor=#fff2cc;strokeWidth=1.2;fontFamily=SimSun;fontSize=17;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;" parent="frames" vertex="1">
           <mxGeometry x="810" y="282" width="230" height="44" as="geometry" />
