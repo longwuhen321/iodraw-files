@@ -189,7 +189,7 @@
         <mxCell id="ZpRElV_JmGpEnk2fnoMA-8" value="ECU" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;" parent="wires" vertex="1">
           <mxGeometry x="1220" y="588" width="90" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="ZpRElV_JmGpEnk2fnoMA-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.015;entryY=0.476;entryDx=0;entryDy=0;entryPerimeter=0;" parent="wires" source="ZpRElV_JmGpEnk2fnoMA-6" edge="1">
+        <mxCell id="ZpRElV_JmGpEnk2fnoMA-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.015;entryY=0.476;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=classic;startFill=1;" parent="wires" source="ZpRElV_JmGpEnk2fnoMA-6" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1080" y="556" />
