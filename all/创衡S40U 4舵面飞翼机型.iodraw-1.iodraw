@@ -269,8 +269,8 @@
         <mxCell id="O6XCD5XbfMg_YHP388uV-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" edge="1" parent="wires" source="O6XCD5XbfMg_YHP388uV-18" target="O6XCD5XbfMg_YHP388uV-16">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="O6XCD5XbfMg_YHP388uV-18" value="惯导固件升级接口，&lt;span style=&quot;background-color: initial;&quot;&gt;刷新固件时使用&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="wires">
-          <mxGeometry x="1120" y="740" width="200" height="40" as="geometry" />
+        <mxCell id="O6XCD5XbfMg_YHP388uV-18" value="惯导固件升级接口" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="wires">
+          <mxGeometry x="1120" y="740" width="160" height="40" as="geometry" />
         </mxCell>
         <mxCell id="O6XCD5XbfMg_YHP388uV-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" edge="1" parent="wires" source="O6XCD5XbfMg_YHP388uV-20" target="O6XCD5XbfMg_YHP388uV-21">
           <mxGeometry relative="1" as="geometry" />
@@ -281,7 +281,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="O6XCD5XbfMg_YHP388uV-21" value="下载日志" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="wires">
-          <mxGeometry x="1120" y="799" width="200" height="41" as="geometry" />
+          <mxGeometry x="1120" y="789" width="200" height="41" as="geometry" />
         </mxCell>
         <mxCell id="junctions" value="电源连接点" parent="0" />
         <mxCell id="labels" value="文字标注" parent="0" />
