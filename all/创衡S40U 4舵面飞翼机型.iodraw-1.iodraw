@@ -234,6 +234,11 @@
             <mxRectangle x="1090" y="760" width="110" height="30" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="O6XCD5XbfMg_YHP388uV-8" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" vertex="1" parent="wires">
+          <mxGeometry x="690" y="814" width="110" height="50" as="geometry">
+            <mxRectangle x="1090" y="760" width="110" height="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="O6XCD5XbfMg_YHP388uV-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;orthogonalLoop=0;strokeColor=#222222;strokeWidth=1.2;startArrow=classic;endArrow=classic;startFill=1;endFill=1;startSize=6;endSize=6;jumpStyle=none;entryX=1.002;entryY=0.834;entryPerimeter=0;entryDx=0;entryDy=0;" edge="1" parent="wires">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="700" y="842" as="sourcePoint" />
@@ -241,11 +246,6 @@
             <Array as="points">
               <mxPoint x="685" y="842" />
             </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="O6XCD5XbfMg_YHP388uV-8" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" vertex="1" parent="wires">
-          <mxGeometry x="690" y="814" width="110" height="50" as="geometry">
-            <mxRectangle x="1090" y="760" width="110" height="30" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
         <mxCell id="O6XCD5XbfMg_YHP388uV-9" value="TTL转232模块" style="shape=text;rounded=0;strokeColor=none;fillColor=none;strokeWidth=0;fontFamily=Times New Roman;fontSize=12;fontColor=#111111;fontStyle=0;html=0;whiteSpace=nowrap;overflow=visible;align=right;verticalAlign=middle;spacing=0;rotation=0;" vertex="1" parent="wires">
