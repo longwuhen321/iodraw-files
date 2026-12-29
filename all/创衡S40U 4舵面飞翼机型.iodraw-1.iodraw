@@ -244,7 +244,7 @@
           <mxGeometry x="60" y="700" width="310" height="110" as="geometry" />
         </mxCell>
         <mxCell id="O6XCD5XbfMg_YHP388uV-4" value="232-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" vertex="1" parent="wires">
-          <mxGeometry x="830" y="750" width="90" height="34" as="geometry">
+          <mxGeometry x="830" y="750" width="40" height="20" as="geometry">
             <mxRectangle x="1090" y="760" width="110" height="30" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
