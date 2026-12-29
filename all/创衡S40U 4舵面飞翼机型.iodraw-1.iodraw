@@ -137,9 +137,8 @@
             <mxPoint x="600" y="820" as="targetPoint" />
             <Array as="points">
               <mxPoint x="830" y="794" />
-              <mxPoint x="680" y="794" />
-              <mxPoint x="680" y="820" />
-              <mxPoint x="561" y="820" />
+              <mxPoint x="590" y="794" />
+              <mxPoint x="590" y="793" />
             </Array>
           </mxGeometry>
         </mxCell>
