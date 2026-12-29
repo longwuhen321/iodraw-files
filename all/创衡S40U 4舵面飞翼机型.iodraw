@@ -28,10 +28,13 @@
             <mxPoint x="560" y="707" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="mE4VjG2YgsgjTHfdD5Ki-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;orthogonalLoop=0;strokeColor=#222222;strokeWidth=1.2;startArrow=none;endArrow=classic;startFill=1;endFill=1;startSize=6;endSize=6;jumpStyle=none;exitX=0.0;exitY=0.2727272727272727;exitPerimeter=0;entryX=1.0;entryY=0.8134715025906736;entryPerimeter=0;" parent="wires" source="ground_station" edge="1">
+        <mxCell id="mE4VjG2YgsgjTHfdD5Ki-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;orthogonalLoop=0;strokeColor=#222222;strokeWidth=1.2;startArrow=none;endArrow=classic;startFill=1;endFill=1;startSize=6;endSize=6;jumpStyle=none;exitX=0.0;exitY=0.2727272727272727;exitPerimeter=0;entryX=1.025;entryY=0.834;entryPerimeter=0;entryDx=0;entryDy=0;" parent="wires" source="ground_station" edge="1" target="connector">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="810" y="753" as="sourcePoint" />
             <mxPoint x="560" y="753" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="685" y="760" />
+            </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="mE4VjG2YgsgjTHfdD5Ki-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;orthogonalLoop=0;strokeColor=#222222;strokeWidth=1.2;startArrow=none;endArrow=classic;startFill=1;endFill=1;startSize=6;endSize=6;jumpStyle=none;exitX=0.0;exitY=0.7272727272727273;exitPerimeter=0;entryX=0.994;entryY=0.877;entryPerimeter=0;entryDx=0;entryDy=0;" parent="wires" edge="1">
