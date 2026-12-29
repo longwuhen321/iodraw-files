@@ -262,11 +262,11 @@
           <mxGeometry x="709" y="770" width="82" height="18" as="geometry" />
         </mxCell>
         <mxCell id="O6XCD5XbfMg_YHP388uV-11" value="TTL端" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" vertex="1" parent="wires">
-          <mxGeometry x="620" y="802" width="40" height="20" as="geometry">
+          <mxGeometry x="700" y="788" width="40" height="20" as="geometry">
             <mxRectangle x="1090" y="760" width="110" height="30" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="O6XCD5XbfMg_YHP388uV-12" value="TTL端" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" vertex="1" parent="wires">
+        <mxCell id="O6XCD5XbfMg_YHP388uV-12" value="232端" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" vertex="1" parent="wires">
           <mxGeometry x="620" y="822" width="40" height="20" as="geometry">
             <mxRectangle x="1090" y="760" width="110" height="30" as="alternateBounds" />
           </mxGeometry>
