@@ -260,7 +260,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="O6XCD5XbfMg_YHP388uV-16" value="422-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" parent="wires" vertex="1">
-          <mxGeometry x="990" y="783" width="40" height="20" as="geometry">
+          <mxGeometry x="986" y="783" width="40" height="20" as="geometry">
             <mxRectangle x="1090" y="760" width="110" height="30" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -274,7 +274,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="O6XCD5XbfMg_YHP388uV-20" value="以太网" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" parent="wires" vertex="1">
-          <mxGeometry x="990" y="832" width="40" height="20" as="geometry">
+          <mxGeometry x="986" y="832" width="40" height="20" as="geometry">
             <mxRectangle x="1090" y="760" width="110" height="30" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
